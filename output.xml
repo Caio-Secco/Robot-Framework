@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2026-01-28T11:26:58.797501" rpa="false" schemaversion="5">
+<suite id="s1" name="Preenchimento Correto" source="c:\Users\COMERCIAL 2\Desktop\CAIO\caio\PROJETOS RICHARD\Teste-robot\testes\preenchimento_correto.robot">
+<test id="s1-t1" name="Verificar se ao preencher corretamente o formulário os dados são inseridos corretamente na lista e se um novo card é criado no time escolhido" line="7">
+<kw name="Dado que eu acesse o Organo" owner="setup_teardown" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-01-28T11:26:59.844334" level="INFO">Opening browser 'Chrome' to base url 'http://localhost:3000/'.</msg>
+<arg>url=http://localhost:3000/</arg>
+<arg>browser=Chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-01-28T11:26:59.843534" elapsed="9.971086"/>
+</kw>
+<status status="PASS" start="2026-01-28T11:26:59.841209" elapsed="9.974276"/>
+</kw>
+<kw name="Dado que eu preencha os campos do formulário" owner="cadastro_organo">
+<kw name="FakerLibrary.First Name">
+<msg time="2026-01-28T11:27:09.823066" level="FAIL">No keyword with name 'FakerLibrary.First Name' found.</msg>
+<var>${Nome}</var>
+<status status="FAIL" start="2026-01-28T11:27:09.822394" elapsed="0.005703">No keyword with name 'FakerLibrary.First Name' found.</status>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${CAMPO_NOME}</arg>
+<arg>${Nome}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-01-28T11:27:09.828811" elapsed="0.000244"/>
+</kw>
+<kw name="FakerLibrary.Job">
+<var>${Cargo}</var>
+<status status="NOT RUN" start="2026-01-28T11:27:09.829502" elapsed="0.000266"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${CAMPO_CARGO}</arg>
+<arg>${Cargo}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-01-28T11:27:09.830709" elapsed="0.000972"/>
+</kw>
+<kw name="FakerLibrary.Image Url">
+<var>${Imagem}</var>
+<arg>width=200</arg>
+<arg>height=100</arg>
+<status status="NOT RUN" start="2026-01-28T11:27:09.833011" elapsed="0.000402"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${CAMPO_IMAGEM}</arg>
+<arg>${Imagem}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-01-28T11:27:09.833985" elapsed="0.000472"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${CAMPO_TIME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-01-28T11:27:09.835650" elapsed="0.000511"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${selecionar_time}[0]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-01-28T11:27:09.836810" elapsed="0.000442"/>
+</kw>
+<status status="FAIL" start="2026-01-28T11:27:09.817149" elapsed="0.021471">No keyword with name 'FakerLibrary.First Name' found.</status>
+</kw>
+<kw name="E clique no botão &quot;Criar Card&quot;" owner="cadastro_organo">
+<status status="NOT RUN" start="2026-01-28T11:27:09.864181" elapsed="0.000442"/>
+</kw>
+<kw name="Então identificar o card no time esperado" owner="cadastro_organo">
+<status status="NOT RUN" start="2026-01-28T11:27:09.872089" elapsed="0.000602"/>
+</kw>
+<kw name="Fechar o navegador" owner="setup_teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-01-28T11:27:09.877527" elapsed="2.533148"/>
+</kw>
+<status status="PASS" start="2026-01-28T11:27:09.876374" elapsed="2.534580"/>
+</kw>
+<status status="FAIL" start="2026-01-28T11:26:59.821019" elapsed="12.590524">No keyword with name 'FakerLibrary.First Name' found.</status>
+</test>
+<status status="FAIL" start="2026-01-28T11:26:58.803437" elapsed="13.610424"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Preenchimento Correto" id="s1" pass="0" fail="1" skip="0">Preenchimento Correto</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-01-28T11:26:59.785377" level="ERROR">Error in file 'c:\Users\COMERCIAL 2\Desktop\CAIO\caio\PROJETOS RICHARD\Teste-robot\resources\main.robot' on line 3: Importing library 'FakerLibrary' failed: ModuleNotFoundError: No module named 'FakerLibrary'
+Traceback (most recent call last):
+  None
+PYTHONPATH:
+  c:\Users\COMERCIAL 2\.vscode\extensions\robocorp.robotframework-lsp-1.13.0\src\robotframework_debug_adapter
+  C:\Users\COMERCIAL 2\Desktop\CAIO\caio\PROJETOS RICHARD\Teste-robot
+  c:\Users\COMERCIAL 2\.vscode\extensions\robocorp.robotframework-lsp-1.13.0\src
+  c:\Users\COMERCIAL 2\.vscode\extensions\robocorp.robotframework-lsp-1.13.0\src\robotframework_ls\vendored
+  c:\Users\COMERCIAL 2\AppData\Local\Programs\Python\Python313\python313.zip
+  c:\Users\COMERCIAL 2\AppData\Local\Programs\Python\Python313\DLLs
+  c:\Users\COMERCIAL 2\AppData\Local\Programs\Python\Python313\Lib
+  c:\Users\COMERCIAL 2\AppData\Local\Programs\Python\Python313
+  c:\Users\COMERCIAL 2\AppData\Local\Programs\Python\Python313\Lib\site-packages</msg>
+</errors>
+</robot>
